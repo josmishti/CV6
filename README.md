@@ -50,7 +50,7 @@
 ---
 
 ## Practical 3: Image Negative and Binary Thresholding
-**Notebook:** [practical3_MishtiJoshi.ipynb]((https://colab.research.google.com/drive/15WkBVvlu-OF37XZxhWpDpmwIvJZcSZ3h?usp=sharing))
+**Notebook:** ([https://colab.research.google.com/drive/15WkBVvlu-OF37XZxhWpDpmwIvJZcSZ3h?usp=sharing](https://colab.research.google.com/drive/15WkBVvlu-OF37XZxhWpDpmwIvJZcSZ3h?usp=sharing))
 
 **Aim:** Separate text from background in document images.
 
