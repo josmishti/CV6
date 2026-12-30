@@ -12,6 +12,7 @@
 | 1 | Grayscale Image Conversion and Analysis | [Open](https://github.com/josmishti/CV6/blob/main/practical1_MishtiJoshi.ipynb) |
 | 2 | RGB Channel Extraction and Visualization | [Open](https://github.com/josmishti/CV6/blob/main/practical2_MishtiJoshi.ipynb) |
 | 3 | Image Negative and Binary Thresholding | [Open](https://github.com/josmishti/CV6/blob/main/practical3_MishtiJoshi.ipynb) |
+| 4	| Geometric Image Transformations	|[Open](https://github.com/josmishti/CV6/blob/main/practical4_MishtiJoshi.ipynb)
 
 ---
 
@@ -66,7 +67,28 @@
 **Key result:** Adaptive thresholding kept all three pages readable, while fixed and Otsu thresholding failed in shadowed areas.
 
 ---
+Practical 4: Geometric Image Transformations
 
+Notebook: practical4_MishtiJoshi.ipynb  | colab link - https://colab.research.google.com/drive/16bqJfNswIG2GZA8sH48VGBpZAwORkw9W?usp=sharing 
+
+Aim: Transform images and compare interpolation methods.
+
+Images: Rocket, astronaut, Chelsea (cat)
+
+Tasks performed
+
+Rotation at 30, 45, 90 and 180 degrees, with and without cropping
+Horizontal translation (50, 100 px) and vertical translation (30, 60 px)
+Scaling at 0.5x, 1.5x and 2.0x
+Horizontal and vertical flipping
+Nearest, Bilinear and Bicubic comparison using PSNR
+Effect of repeated resizing and a dimension table
+
+Key result: Bicubic interpolation gave the highest PSNR on all three images.
+
+Tools
+
+Python, OpenCV, NumPy, Pandas, Matplotlib, Google Colab
 ## Tools
 Python, OpenCV, NumPy, Pandas, Matplotlib, Google Colab
 
