@@ -9,7 +9,7 @@
 ## Index
 | No. | Title | Notebook |
 |---|---|---|
-| 1 | Grayscale Image Conversion and Analysis | [Open](https://github.com/josmishti/CV6/blob/main/practical1_MishtiJoshi.ipynb) |
+| 1 | Grayscale Image Conversion and Analysis | [Open](https://colab.research.google.com/drive/1VOV1hEUkJlLSV9TRnNdA1Ap7ABjDKI-v?usp=sharing) |
 | 2 | RGB Channel Extraction and Visualization | [Open](https://github.com/josmishti/CV6/blob/main/practical2_MishtiJoshi.ipynb) |
 | 3 | Image Negative and Binary Thresholding | [Open](https://github.com/josmishti/CV6/blob/main/practical3_MishtiJoshi.ipynb) |
 
