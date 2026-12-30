@@ -9,7 +9,7 @@
 ## Index
 | No. | Title | Notebook |
 |---|---|---|
-| 1 | Grayscale Image Conversion and Analysis | [Open](https://colab.research.google.com/drive/1VOV1hEUkJlLSV9TRnNdA1Ap7ABjDKI-v?usp=sharing) |
+| 1 | Grayscale Image Conversion and Analysis | [Open](https://github.com/josmishti/CV6/blob/main/practical1_MishtiJoshi.ipynb) |
 | 2 | RGB Channel Extraction and Visualization | [Open](https://github.com/josmishti/CV6/blob/main/practical2_MishtiJoshi.ipynb) |
 | 3 | Image Negative and Binary Thresholding | [Open](https://github.com/josmishti/CV6/blob/main/practical3_MishtiJoshi.ipynb) |
 
@@ -34,7 +34,7 @@
 ---
 
 ## Practical 2: RGB Channel Extraction and Visualization
-[practical2_MishtiJoshi.ipynb](practical2_MishtiJoshi.ipynb) | colab link - https://colab.research.google.com/drive/1VOV1hEUkJlLSV9TRnNdA1Ap7ABjDKI-v?usp=sharing
+**Notebook:** [practical2_MishtiJoshi.ipynb](practical2_MishtiJoshi.ipynb) | colab link - https://colab.research.google.com/drive/1QZ-tCnJT_qnABFr5WyBMIEuetMXkI3qn?usp=sharing
 
 **Aim:** Separate colour channels and detect green regions.
 
@@ -50,7 +50,7 @@
 ---
 
 ## Practical 3: Image Negative and Binary Thresholding
-**Notebook:** [practical3_MishtiJoshi.ipynb]([https://github.com/josmishti/CV6/blob/main/practical3_MishtiJoshi.ipynb](https://colab.research.google.com/drive/15WkBVvlu-OF37XZxhWpDpmwIvJZcSZ3h?usp=sharing))
+**Notebook:** [practical3_MishtiJoshi.ipynb]((https://colab.research.google.com/drive/15WkBVvlu-OF37XZxhWpDpmwIvJZcSZ3h?usp=sharing))
 
 **Aim:** Separate text from background in document images.
 
