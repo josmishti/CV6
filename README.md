@@ -2,7 +2,7 @@
 # CV6: Computer Vision Practicals
 
 **Name:** Mishti Joshi  
-**Enrollment No.:** PU02424EUG242410045  
+**Enrollment No.:** PU02424EUG10045  
 **University:** Avantika University, Ujjain  
 **Course:** Computer Vision
 
